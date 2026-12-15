@@ -2,7 +2,7 @@
 
 ---
 
-## About me [**[appjava.dev]**](https://appjava.pages.dev)
+## About me [**[appjava.dev]**](https://appjava.dev)
 
 ![IoT](https://img.shields.io/badge/I’m_currently_working_on-IoT_Projects-blue)
 
@@ -14,12 +14,12 @@
 
 ![Electronics](https://img.shields.io/badge/Ask_me_about-Arduino_and_ESP-red)
 
-| 📫 | [**projects.appjavadev@gmail.com**](mailto:projects.appjavadev@gmail.com) |
+| 📫 | [**contact@appjava.dev**](mailto:contact@appjava.dev) |
 | :--- | :--- |
-| ⭐ | **+10 years** as mechanical design engineer [**[ING CV]**](https://ingjava.web.app) |
+| ⭐ | **+10 years** as mechanical design engineer [**[IngJAVA]**](https://ingjava.com) |
 
 
-<!--### <a href="https://appjava.pages.dev/" target="_blank">[Personal Web]</a>-->
+<!--### <a href="https://appjava.dev/" target="_blank">[Personal Web]</a>-->
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/N4N61N8G8Z)
 
